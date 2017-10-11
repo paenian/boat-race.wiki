@@ -1,0 +1,30 @@
+# Pulse Pump Boat
+
+Using the Japanese shishi-odoshi (scare-deer) to drive boats down a channel with pulses of water - this should allow for non-boat-shaped objects to flourish.
+
+I think it's a cool idea for a boat race because there aren't boats optimized for water pulsing; it's a very open thought area as far as design goes.
+Shishi-odoshi
+
+A Shishi-odoshi is a (traditionally) bamboo bucket with a pivot above its center of gravity. As it fills with water, the bucket over-balances, turns and dumps out its water. The noise of the bamboo striking rock is supposed to upset the silence of the garden and scare away the critters.
+
+You can find modern versions in any kid's water park.
+
+# Track
+* You'll need a small water pump
+* at least one length of 1/2 round gutter
+* 2 1x3 boards for gutter mounting
+* 2 printed gutter mounts per gutter
+* 2 printed elevation feet
+* 2 printed feet
+
+
+# Boat Rules
+* Size: There's an STL for a tube with a lid - the boat must fit in there.
+ * We'll test by printing the tube + lid, and trying to shove your boat in there.
+ * Boat AS RACED must fit in the box - no post-construction or deployment allowed.
+* For this contest, there is no propulsion.
+* Classes:
+ * 3D Printed Class: Must be 100% printed.  Any assembly must be clips or friction fit - no glue.
+  * Hard mode: No post-processing at all - from printer to track.
+ * Paper Class: Single sheet of 8.5x11 paper, folded as desired.
+ * Unlimited Class: Gotta fit in the sizebox.
