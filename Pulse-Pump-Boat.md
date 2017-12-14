@@ -9,6 +9,18 @@ A Shishi-odoshi is a (traditionally) bamboo bucket with a pivot above its center
 
 You can find modern versions in any kid's water park.
 
+# Boat Rules
+* Size: There's an STL for a tube with a lid - the boat must fit in there.
+  * We'll test by printing the tube + lid, and trying to shove your boat in there.
+  * Boat AS RACED must fit in the box - no post-construction or deployment allowed.
+* For this contest, there is no propulsion; the angled track and water pulses provide propulsion.
+* Classes:
+  * 3D Printed Class: Must be 100% printed.  Any assembly must be clips or friction fit - no glue.
+    * Hard mode: No post-processing at all - from printer to track.
+  * Butcher Paper Class: Single sheet of 8.5x11 paper, folded as desired.
+  * Unlimited Class: Gotta fit in the sizebox.
+
+
 # Track
 See [[Race Track]] to build the track base.  To that we'll add one Shishi-Odoshi per lane.
 1. Get the track going :-)
@@ -17,14 +29,3 @@ See [[Race Track]] to build the track base.  To that we'll add one Shishi-Odoshi
 * shishi_axle.stl - any plastic
 * shishi_dumper.stl - any plastic, again lots of walls to try and get it watertight
 * shishi_spout.stl - 
-
-# Boat Rules
-* Size: There's an STL for a tube with a lid - the boat must fit in there.
- * We'll test by printing the tube + lid, and trying to shove your boat in there.
- * Boat AS RACED must fit in the box - no post-construction or deployment allowed.
-* For this contest, there is no propulsion.
-* Classes:
- * 3D Printed Class: Must be 100% printed.  Any assembly must be clips or friction fit - no glue.
-  * Hard mode: No post-processing at all - from printer to track.
- * Paper Class: Single sheet of 8.5x11 paper, folded as desired.
- * Unlimited Class: Gotta fit in the sizebox.
