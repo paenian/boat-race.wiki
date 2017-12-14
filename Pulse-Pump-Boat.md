@@ -10,13 +10,13 @@ A Shishi-odoshi is a (traditionally) bamboo bucket with a pivot above its center
 You can find modern versions in any kid's water park.
 
 # Track
-* You'll need a small water pump
-* at least one length of 1/2 round gutter
-* 2 1x3 boards for gutter mounting
-* 2 printed gutter mounts per gutter
-* 2 printed elevation feet
-* 2 printed feet
-
+See [[Race Track]] to build the track base.  To that we'll add one Shishi-Odoshi per lane.
+1. Get the track going :-)
+2. Print out parts, 4 of each:
+* shishi_frame.stl - any hard plastic, lots of external walls to make it watertight
+* shishi_axle.stl - any plastic
+* shishi_dumper.stl - any plastic, again lots of walls to try and get it watertight
+* shishi_spout.stl - 
 
 # Boat Rules
 * Size: There's an STL for a tube with a lid - the boat must fit in there.
