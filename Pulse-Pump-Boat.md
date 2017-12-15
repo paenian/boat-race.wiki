@@ -14,6 +14,7 @@ You can find modern versions in any kid's water park.
   * We'll test by printing the tube + lid, and trying to shove your boat in there.
   * Boat AS RACED must fit in the box - no post-construction or deployment allowed.
 * For this contest, there is no propulsion; the angled track and water pulses provide propulsion.
+* The boat must be stable on a 15 degree slope - no rolling boats, must be powered (or at least started) by the shishi-odoshi.
 * Classes:
   * 3D Printed Class: Must be 100% printed.  Any assembly must be clips or friction fit - no glue.
     * Hard mode: No post-processing at all - from printer to track.
